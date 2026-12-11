@@ -1,0 +1,5 @@
+shipping_mode,delivered_orders,high_risk_orders,delayed_orders,risk_percentage,actual_delay_percentage
+First Class,9602,9602,9602,100.0,100.0
+Same Day,3407,1648,1648,48.371000880540066,48.371000880540066
+Second Class,12256,9803,9803,79.9853133159269,79.9853133159269
+Standard Class,37632,14995,14995,39.846407312925166,39.846407312925166
